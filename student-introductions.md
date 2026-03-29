@@ -24,4 +24,10 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 - **Fun Fact:** 
 - **Date Added:** 
 
-
+### Ravindu Thilakarathna
+- **GitHub Username:** @RAVINDUTRP
+- **Location:** Horana
+- **Background:** IT Undergaduate Student at SLIIT
+- **Learning Goals:** Master Git workflows and collaborative development
+- **Fun Fact:** I’m always trying to upgrade myself step by step 😌!
+- **Date Added:** March 29, 2026
